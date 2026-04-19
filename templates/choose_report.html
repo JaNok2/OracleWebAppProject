@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Choose a Report</h2>
+<div class="button-container">
+  <a href="{{ url_for('pdf_report', report_type=1) }}">Full List</a>
+  <a href="{{ url_for('pdf_report', report_type=2) }}">Grouped by Date</a>
+  <a href="{{ url_for('pdf_report', report_type=3) }}">Monthly Chart</a>
+</div>
+{% endblock %}

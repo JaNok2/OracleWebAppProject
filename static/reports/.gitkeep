@@ -1,0 +1,2 @@
+# This file keeps the empty static/reports/ directory in git.
+# Generated PDF reports land here at runtime and are gitignored.
